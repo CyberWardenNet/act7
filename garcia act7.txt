@@ -1,0 +1,10 @@
+What type of attack did you find most difficult? Why?
+- Ransomware, because they flood the network with massive traffic from many source.
+Which mitigation strategy did you use most often?
+- Isolating affected systems and IP Blocking.
+How did the logs panel help you understand the attack?
+- it provided the blueprints of the attack.
+Why is quick decision-making important in cybersecurity?
+- to minimize damage
+What will you improve next time?
+-setting better automated alerts to helps catch the attecks
